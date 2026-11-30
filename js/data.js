@@ -331,7 +331,7 @@ window.ANSH_DATA = {
           "meta": "1986 · The Smiths",
           "img": "https://coverartarchive.org/release-group/d8dde278-482c-3cc8-a530-fea70476f3a5/front-500",
           "rewatchUrl": "https://rewatch.cc/album/the-queen-is-dead",
-          "mediaUrl": "https://music.apple.com/in/album/the-queen-is-dead/800092985?uo=4"
+          "mediaUrl": "https://music.apple.com/in/album/the-queen-is-dead-deluxe-edition/1257810218?uo=4"
         }
       ]
     },
