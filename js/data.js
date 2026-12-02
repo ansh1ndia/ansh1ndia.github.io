@@ -324,7 +324,7 @@ window.ANSH_DATA = {
           "meta": "2020 · MC STAN",
           "img": "https://coverartarchive.org/release-group/abcf60d1-a1ff-4f0a-9633-098090c655b8/front-500",
           "rewatchUrl": "https://rewatch.cc/album/tadipaar",
-          "mediaUrl": "https://www.youtube.com/results?search_query=Tadipaar%20%20MC%20STAN%20full%20album"
+          "mediaUrl": "https://music.apple.com/in/album/tadipaar-original-motion-picture-soundtrack/1536823779?uo=4"
         },
         {
           "name": "The Queen Is Dead",
