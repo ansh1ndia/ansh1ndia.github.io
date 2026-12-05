@@ -161,7 +161,7 @@ window.ANSH_DATA = {
         {
           "name": "Superman",
           "meta": "2025 · James Gunn",
-          "img": "https://image.tmdb.org/t/p/w500/ldyfo0BKmz5rWtJJKCvwaNS4cJT.jpg",
+          "img": "https://image.tmdb.org/t/p/w500/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg",
           "rewatchUrl": "https://rewatch.cc/film/superman",
           "mediaUrl": "https://www.youtube.com/results?search_query=Superman%202025%20official%20trailer"
         },
@@ -251,7 +251,7 @@ window.ANSH_DATA = {
         },
         {
           "name": "Game of Thrones",
-          "meta": "2011 · David Benioff, D. B. Weiss",
+          "meta": "2011 · David Benioff, D.B. Weiss",
           "img": "https://image.tmdb.org/t/p/w500/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg",
           "rewatchUrl": "https://rewatch.cc/series/game-of-thrones",
           "mediaUrl": "https://www.youtube.com/results?search_query=Game%20of%20Thrones%20official%20trailer"
@@ -376,7 +376,7 @@ window.ANSH_DATA = {
           "meta": "1993 · The Cranberries",
           "img": "https://coverartarchive.org/release-group/e6b486b3-68e7-331c-a078-94fd71d61877/front-500",
           "rewatchUrl": "https://rewatch.cc/track/linger",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/a8/83/04a883ce-4300-3cbd-6e6c-4e09f24f082f/mzaf_2608998207305857550.plus.aac.p.m4a"
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/00/ae/8c00aefb-f188-c3fc-16c9-10903bbf4ab7/mzaf_6940564345659969386.plus.aac.p.m4a"
         }
       ]
     }
