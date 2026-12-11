@@ -355,7 +355,7 @@ window.ANSH_DATA = {
           "meta": "1986 · The Smiths",
           "img": "https://coverartarchive.org/release-group/d8dde278-482c-3cc8-a530-fea70476f3a5/front-500",
           "rewatchUrl": "https://rewatch.cc/track/there-is-a-light-that-never-goes-out",
-          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/c9/1d/4ec91df8-8524-b6ac-812c-fb38054be09d/mzaf_3253228293752173874.plus.aac.p.m4a"
+          "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/9e/03/969e0386-1086-7118-54ab-cf54972eb0f2/mzaf_8053535399759677731.plus.aac.p.m4a"
         },
         {
           "name": "Ivy",
