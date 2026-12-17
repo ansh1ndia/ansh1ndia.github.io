@@ -197,6 +197,13 @@ window.ANSH_DATA = {
       "recentLabel": "Recent Film Diary",
       "recent": [
         {
+          "name": "Avengers: Doomsday World Premiere",
+          "meta": "17 December 2026 · 70%",
+          "img": "https://image.tmdb.org/t/p/w500/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+          "rewatchUrl": "https://rewatch.cc/film/avengers-doomsday-world-premiere",
+          "mediaUrl": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%20World%20Premiere%20official%20trailer"
+        },
+        {
           "name": "Ramayana: Rise of a Legend",
           "meta": "23 November 2026 · 80%",
           "img": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
@@ -276,16 +283,6 @@ window.ANSH_DATA = {
           "img": "https://image.tmdb.org/t/p/w500/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg",
           "rewatchUrl": "https://rewatch.cc/series/hannibal",
           "mediaUrl": "https://www.youtube.com/results?search_query=Hannibal%20official%20trailer"
-        }
-      ],
-      "recentLabel": "Recent Series Diary",
-      "recent": [
-        {
-          "name": "Lanterns",
-          "meta": "5 October 2026 · 100%",
-          "img": "https://image.tmdb.org/t/p/w500/rb94rKVIzLyfWufIN7WqLvadBDH.jpg",
-          "rewatchUrl": "https://rewatch.cc/series/lanterns",
-          "mediaUrl": "https://www.youtube.com/results?search_query=Lanterns%20official%20trailer"
         }
       ]
     },
