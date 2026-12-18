@@ -227,7 +227,7 @@ window.ANSH_DATA = {
         {
           "name": "Drishyam: The Conclusion",
           "meta": "18 October 2026 · 40%",
-          "img": "https://image.tmdb.org/t/p/w500/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
+          "img": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
           "rewatchUrl": "https://rewatch.cc/film/drishyam-the-conclusion",
           "mediaUrl": "https://www.youtube.com/results?search_query=Drishyam%3A%20The%20Conclusion%20official%20trailer"
         },
